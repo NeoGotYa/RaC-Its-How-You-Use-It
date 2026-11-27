@@ -1,7 +1,2 @@
-Native PC port of R&C Size Matters (windows only)
-
-widescreen support
-60fps
-new rebalanced game modes  
-
-[RaC Its How You Use It v1.0.zip](https://github.com/user-attachments/files/35128473/RaC.Its.How.You.Use.It.v1.0.zip)
+setup
+simply open the launcher in the .exe file and choose your own disk image of ‘Ratchet and Clank: Size matters’ on PSP, click ‘install game’ the program will decompile and recompile the game to work on windows (windows only). when it’s done you click ‘play game’ and the game boots after setup and is fully playable from start to finish
